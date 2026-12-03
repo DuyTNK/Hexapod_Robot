@@ -1,0 +1,10 @@
+Change Component Footprint: Designator=7V4 #3 Old Footprint=Header 2P DC 2.54 New Footprint=XH2.54M-2
+Change Component Comment : Designator=7V4 #3 Old Comment=Header 2P 2.54 Duc Cong New Comment=Header 2P 2.54 Duc Thang
+Change component parameters: Designator = "7V4 #3" ("7V4 #3"); Footprint = "Header 2P DC 2.54"; UniqueID = "\WYGCRRTP" ("\WYGCRRTP")
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH001283"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "Header 2P XH2.54-2P Ð?c Th?ng"; VariantName = "[No Variations]"
+Added Member To Class: ClassName=Mach_phan_phoi Member=Component 5V Header 2P 2.54 Duc Thang

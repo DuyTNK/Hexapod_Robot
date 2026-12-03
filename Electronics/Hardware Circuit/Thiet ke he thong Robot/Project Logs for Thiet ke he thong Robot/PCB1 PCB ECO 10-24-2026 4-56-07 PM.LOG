@@ -1,0 +1,4 @@
+Change Component Designator: OldDesignator=H? NewDesignator=Driver #1
+Change Component Designator: OldDesignator=H? NewDesignator=Driver #2
+Added Member To Class: ClassName=Mach_phan_phoi Member=Component Driver #1 Header 6P 2.54 Duc Thang
+Added Member To Class: ClassName=Mach_phan_phoi Member=Component Driver #2 Header 6P 2.54 Duc Thang

@@ -1,0 +1,32 @@
+Added Component: Designator=C?u chì 5V(De Cau Chi 520 630)
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH001473"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten"; Value = "Ð? C?u Chì 5x20MM 6x30MM SMD01"; VariantName = "[No Variations]"
+Added Component: Designator=C?u chì 6V6 #1(De Cau Chi 520 630)
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH001473"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten"; Value = "Ð? C?u Chì 5x20MM 6x30MM SMD01"; VariantName = "[No Variations]"
+Added Component: Designator=C?u chì 6V6 #2(De Cau Chi 520 630)
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH001473"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten"; Value = "Ð? C?u Chì 5x20MM 6x30MM SMD01"; VariantName = "[No Variations]"
+Added Component: Designator=C?u chì t?ng(De Cau Chi 520 630)
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH001473"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten"; Value = "Ð? C?u Chì 5x20MM 6x30MM SMD01"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=Net5V_1 Pin=C?u chì 5V-1
+Added Pin To Net: NetName=Net5V_1 Pin=C?u chì 5V-1
+Added Pin To Net: NetName=5V Pin=C?u chì 5V-2
+Added Pin To Net: NetName=5V Pin=C?u chì 5V-2
+Added Pin To Net: NetName=Net6V6 #1_1 Pin=C?u chì 6V6 #1-1
+Added Pin To Net: NetName=Net6V6 #1_1 Pin=C?u chì 6V6 #1-1
+Added Pin To Net: NetName=6V6 #1 Pin=C?u chì 6V6 #1-2
+Added Pin To Net: NetName=6V6 #1 Pin=C?u chì 6V6 #1-2
+Added Pin To Net: NetName=Net6V6 #2_1 Pin=C?u chì 6V6 #2-1
+Added Pin To Net: NetName=Net6V6 #2_1 Pin=C?u chì 6V6 #2-1
+Added Pin To Net: NetName=6V6 #2 Pin=C?u chì 6V6 #2-2
+Added Pin To Net: NetName=6V6 #2 Pin=C?u chì 6V6 #2-2
+Added Pin To Net: NetName=Net7V4 #1_1 Pin=C?u chì t?ng-1
+Added Pin To Net: NetName=Net7V4 #1_1 Pin=C?u chì t?ng-1
+Added Pin To Net: NetName=7V4 Pin=C?u chì t?ng-2
+Added Pin To Net: NetName=7V4 Pin=C?u chì t?ng-2
+Added Member To Class: ClassName=Mach_phan_phoi Member=Component C?u chì 5V 520
+Added Member To Class: ClassName=Mach_phan_phoi Member=Component C?u chì 6V6 #1 520
+Added Member To Class: ClassName=Mach_phan_phoi Member=Component C?u chì 6V6 #2 520
+Added Member To Class: ClassName=Mach_phan_phoi Member=Component C?u chì t?ng 520

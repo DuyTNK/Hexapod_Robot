@@ -1,0 +1,20 @@
+Change Component Designator: OldDesignator=6V6 #1 NewDesignator=JP?
+Change Component Designator: OldDesignator=6V6 #2 NewDesignator=JP?
+Change Component Designator: OldDesignator=7V4 NewDesignator=H?
+Added Component: Designator=JP?(JP 1x2 DC)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH000904"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "Jump Ðon Ð?c 2.54MM 1x40P Cong Ð?ng"; VariantName = "[No Variations]"
+Added Member To Class: ClassName=Mach_phan_phoi Member=Component H? Header 10P 2.54 Duc Thang
+Added Member To Class: ClassName=Mach_phan_phoi Member=Component H? Header 10P 2.54 Duc Thang
+Added Member To Class: ClassName=Mach_phan_phoi Member=Component H? Header 6P 2.54 Duc Thang
+Added Member To Class: ClassName=Mach_phan_phoi Member=Component H? Header 6P 2.54 Duc Thang
+Added Member To Class: ClassName=Mach_phan_phoi Member=Component JP? JP 1x20 2.54
+Added Member To Class: ClassName=Mach_phan_phoi Member=Component JP? JP 1x20 2.54
+Added Member To Class: ClassName=Mach_phan_phoi Member=Component JP? JP 1x2 2.54
+Added Member To Class: ClassName=Mach_phan_phoi Member=Component JP? JP 1x2 2.54
+Added Member To Class: ClassName=Mach_phan_phoi Member=Component JP? JP 1x6 2.54
+Added Member To Class: ClassName=Mach_phan_phoi Member=Component JP? JP 1x6 2.54

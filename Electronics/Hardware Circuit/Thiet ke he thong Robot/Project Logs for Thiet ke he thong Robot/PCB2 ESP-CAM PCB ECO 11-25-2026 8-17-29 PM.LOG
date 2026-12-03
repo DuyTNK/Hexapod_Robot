@@ -1,0 +1,15 @@
+Removed Pin From Net: NetName=5V Pin=H?-1
+Removed Pin From Net: NetName=GND Pin=H?-2
+Removed Pin From Net: NetName=GPIO13 Pin=H?-3
+Removed Pin From Net: NetName=GPIO14 Pin=H?-4
+Removed Pin From Net: NetName=NT Pin=H?-5
+Removed Pin From Net: NetName=SHUT Pin=H?-6
+Added Pin To Net: NetName=SHUT Pin=H?-1
+Added Pin To Net: NetName=NT Pin=H?-2
+Added Pin To Net: NetName=GPIO14 Pin=H?-3
+Added Pin To Net: NetName=GPIO13 Pin=H?-4
+Added Pin To Net: NetName=GND Pin=H?-5
+Added Pin To Net: NetName=5V Pin=H?-6
+Added Member To Class: ClassName=ESP-CAM Member=Component C? 10uF
+Added Member To Class: ClassName=ESP-CAM Member=Component H? ESP32-CAM Header
+Added Member To Class: ClassName=ESP-CAM Member=Component JP? ESP Col 1

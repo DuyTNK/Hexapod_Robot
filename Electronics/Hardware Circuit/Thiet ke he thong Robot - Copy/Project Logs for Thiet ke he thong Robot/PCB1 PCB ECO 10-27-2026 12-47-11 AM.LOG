@@ -1,0 +1,5 @@
+Removed Pin From Net: NetName=Net7V4 #1_1 Pin=Cau chi tong-1
+Removed Pin From Net: NetName=Net7V4 #1_1 Pin=Cau chi tong-1
+Removed Member From Class: ClassName=Mach_phan_phoi Member=Cau chi tong
+Added Pin To Net: NetName=Net7V4 #1_1 Pin=7V4 #3-1
+Change Net Name : Old Net Name=Net7V4 #1_1 New Net Name=7V4

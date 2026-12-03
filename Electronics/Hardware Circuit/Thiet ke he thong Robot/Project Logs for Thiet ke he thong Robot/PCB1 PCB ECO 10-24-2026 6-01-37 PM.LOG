@@ -1,0 +1,5 @@
+Added Pin To Net: NetName=GND Pin=6V6 #1-2
+Added Pin To Net: NetName=GND Pin=6V6 #2-2
+Added Pin To Net: NetName=6V6 Pin=6V6 #1-1
+Added Pin To Net: NetName=6V6 Pin=6V6 #2-1
+Added Net: Name=6V6

@@ -1,0 +1,8 @@
+Added Pin To Net: NetName=Net7V4 #1_1 Pin=7V4-1
+Added Pin To Net: NetName=Net7V4 #1_1 Pin=7V4 #1-1
+Added Pin To Net: NetName=Net7V4 #1_1 Pin=7V4 #2-1
+Added Net: Name=Net7V4 #1_1
+Added Pin To Net: NetName=Net7V4 #1_2 Pin=7V4-2
+Added Pin To Net: NetName=Net7V4 #1_2 Pin=7V4 #1-2
+Added Pin To Net: NetName=Net7V4 #1_2 Pin=7V4 #2-2
+Added Net: Name=Net7V4 #1_2

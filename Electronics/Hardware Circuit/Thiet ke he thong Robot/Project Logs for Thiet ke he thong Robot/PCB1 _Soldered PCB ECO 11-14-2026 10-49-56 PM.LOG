@@ -1,0 +1,6 @@
+Removed Pin From Net: NetName=6V6 #2 Pin=Driver #1-6
+Removed Pin From Net: NetName=6V6 #1 Pin=Driver #2-1
+Added Pin To Net: NetName=6V6 #1 Pin=Driver #1-6
+Added Pin To Net: NetName=6V6 #2 Pin=Driver #2-1
+Change Net Name : Old Net Name=OE #1 New Net Name=OE #2
+Change Net Name : Old Net Name=OE #2 New Net Name=OE #1

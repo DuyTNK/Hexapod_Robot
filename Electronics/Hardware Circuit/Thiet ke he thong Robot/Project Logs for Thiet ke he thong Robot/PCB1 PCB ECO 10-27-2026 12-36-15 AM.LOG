@@ -1,0 +1,29 @@
+Removed Pin From Net: NetName=5V Pin=5V-1
+Removed Pin From Net: NetName=6V6 #1 Pin=6V6 #1-1
+Removed Pin From Net: NetName=6V6 #2 Pin=6V6 #2-1
+Removed Pin From Net: NetName=7V4 Pin=7V4 #3-1
+Removed Pin From Net: NetName=GND Pin=HC-SR04-1
+Removed Pin From Net: NetName=B1 Pin=HC-SR04-2
+Removed Pin From Net: NetName=B0 Pin=HC-SR04-3
+Removed Pin From Net: NetName=5V Pin=HC-SR04-4
+Add Pin To Net: Unknown Pin: Pin C?u chì 5V-2
+Add Pin To Net: Unknown Pin: Pin C?u chì 6V6 #1-2
+Add Pin To Net: Unknown Pin: Pin C?u chì 6V6 #2-2
+Add Pin To Net: Unknown Pin: Pin C?u chì t?ng-1
+Added Pin To Net: NetName=5V Pin=HC-SR04-1
+Added Pin To Net: NetName=B0 Pin=HC-SR04-2
+Added Pin To Net: NetName=B1 Pin=HC-SR04-3
+Added Pin To Net: NetName=GND Pin=HC-SR04-4
+Change Net Name : Old Net Name=7V4 New Net Name=Net7V4 #1_1
+Added Pin To Net: NetName=7V4 Pin=7V4 #3-1
+Added Net: Name=7V4
+Added Pin To Net: NetName=Net5V_1 Pin=5V-1
+Added Net: Name=Net5V_1
+Added Pin To Net: NetName=Net6V6 #1_1 Pin=6V6 #1-1
+Added Net: Name=Net6V6 #1_1
+Added Pin To Net: NetName=Net6V6 #2_1 Pin=6V6 #2-1
+Added Net: Name=Net6V6 #2_1
+Add Class Member: Failed to add class member : Component C?u chì 5V Fuse
+Add Class Member: Failed to add class member : Component C?u chì 6V6 #1 Fuse
+Add Class Member: Failed to add class member : Component C?u chì 6V6 #2 Fuse
+Add Class Member: Failed to add class member : Component C?u chì t?ng Fuse

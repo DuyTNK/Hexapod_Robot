@@ -1,0 +1,13 @@
+Change Component Designator: OldDesignator=JP? NewDesignator=6V6 #1
+Change Component Designator: OldDesignator=JP? NewDesignator=6V6 #2
+Change Component Designator: OldDesignator=JP? NewDesignator=7V4
+Added Member To Class: ClassName=Mach_phan_phoi Member=Component 6V6 #1 JP 1x2 2.54
+Added Member To Class: ClassName=Mach_phan_phoi Member=Component 6V6 #2 JP 1x2 2.54
+Added Member To Class: ClassName=Mach_phan_phoi Member=Component 7V4 JP 1x2 2.54
+Added Member To Class: ClassName=Mach_phan_phoi Member=Component H? Header 10P 2.54 Duc Thang
+Added Member To Class: ClassName=Mach_phan_phoi Member=Component H? Header 6P 2.54 Duc Thang
+Added Member To Class: ClassName=Mach_phan_phoi Member=Component H? Header 6P 2.54 Duc Thang
+Added Member To Class: ClassName=Mach_phan_phoi Member=Component H? Header 10P 2.54 Duc Thang
+Added Member To Class: ClassName=Mach_phan_phoi Member=Component JP? JP 1x20 2.54
+Added Member To Class: ClassName=Mach_phan_phoi Member=Component JP? JP 1x6 2.54
+Added Member To Class: ClassName=Mach_phan_phoi Member=Component JP? JP 1x20 2.54

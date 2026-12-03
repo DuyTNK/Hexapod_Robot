@@ -1,0 +1,6 @@
+Added Component: Designator=*(JP8X2)
+Added Component: Designator=JP?(CON6)
+Add component (AddParameter): Name = "Value"; Value = "Connector 6"; VariantName = "[No Variations]"
+Added Component: Designator=JP?(CON6)
+Add component (AddParameter): Name = "Value"; Value = "Connector 6"; VariantName = "[No Variations]"
+Added Class: Name=Mach_phan_phoi

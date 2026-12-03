@@ -1,0 +1,22 @@
+Change Component Footprint: Designator=JP? Old Footprint=JP 1x6 CC New Footprint=JP 1x6 DT
+Change Component Footprint: Designator=JP? Old Footprint=JP 1x6 CC New Footprint=JP 1x6 DT
+Change component parameters: Designator = "JP?" ("JP?"); Footprint = "JP 1x6 CC"; UniqueID = "\ZQTVMRTK" ("\ZQTVMRTK")
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH000903"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "Jump Ðon Ð?c 2.54MM 1x40P Th?ng 11MM"; VariantName = "[No Variations]"
+Change component parameters: Designator = "JP?" ("JP?"); Footprint = "JP 1x6 CC"; UniqueID = "\OJFTGZLQ" ("\OJFTGZLQ")
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH000903"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "Jump Ðon Ð?c 2.54MM 1x40P Th?ng 11MM"; VariantName = "[No Variations]"
+Added Member To Class: ClassName=Mach_phan_phoi Member=Component H? Header 10P 2.54 Duc Thang
+Added Member To Class: ClassName=Mach_phan_phoi Member=Component H? Header 10P 2.54 Duc Thang
+Added Member To Class: ClassName=Mach_phan_phoi Member=Component H? Header 6P 2.54 Duc Thang
+Added Member To Class: ClassName=Mach_phan_phoi Member=Component JP? JP 1x6 2.54
+Added Member To Class: ClassName=Mach_phan_phoi Member=Component JP? JP 1x20 2.54
+Added Member To Class: ClassName=Mach_phan_phoi Member=Component JP? JP 1x6 2.54

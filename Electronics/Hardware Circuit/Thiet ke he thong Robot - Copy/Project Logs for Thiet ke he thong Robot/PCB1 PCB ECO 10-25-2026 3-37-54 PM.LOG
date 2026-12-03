@@ -1,0 +1,3 @@
+Added Pin To Net: NetName=B1 Pin=HC-SR04-2
+Added Pin To Net: NetName=B0 Pin=HC-SR04-3
+Added Member To Class: ClassName=Mach_phan_phoi Member=Component 7V4 #1

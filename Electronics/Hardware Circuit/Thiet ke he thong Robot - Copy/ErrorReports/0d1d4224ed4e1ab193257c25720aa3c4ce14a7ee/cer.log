@@ -1,0 +1,51 @@
+[11/17/26 20:53:57] info     ================= cer started =================
+[11/17/26 20:53:57] info     D:\Autodesk - AutoCAD\AutoCAD 2027\cer.dll, 7.2.4+20251128.8f05bb68.927
+[11/17/26 20:53:57] info     Setting key SP/SDK_VERSION, value 7.2.4+20251128.8f05bb68.927 (maxCount 1)
+[11/17/26 20:53:57] info     Setting key SP/PRODUCT_NAME_HASH, value 0d1d4224ed4e1ab193257c25720aa3c4ce14a7ee (maxCount 1)
+[11/17/26 20:53:57] info     Setting key SP/RUNTIME_ARCH, value 1 (maxCount 1)
+[11/17/26 20:53:57] info     Set senddmp exe path to D:\Autodesk - AutoCAD\AutoCAD 2027\CER\senddmp.exe
+[11/17/26 20:53:57] info     The cer_service exe D:\Autodesk - AutoCAD\AutoCAD 2027\CER\service\cer_service.exe is not in folder D:\Autodesk - AutoCAD\AutoCAD 2027\CER\, it's not a sandbox
+[11/17/26 20:53:57] info     Set upi exe path to D:\Autodesk - AutoCAD\AutoCAD 2027\CER\upi.exe
+[11/17/26 20:53:57] info     launching D:\Autodesk - AutoCAD\AutoCAD 2027\CER\upi.exe --cmd=get-device-id C:\Users\dlt20\AppData\Local\Temp\15FCE767F24F74D1\Temp\upi_deviceid2
+[11/17/26 20:53:58] info     Set deviceID2 to 6614B5F201EE60C3079126FE1943678FCFE13CF02E3FEFAB44729F8C42A00AFE&8C374B8F639516B74187044BBDD1B8E04029E3A7917D3BBA0632FDECB6883B0F&A42AC119913BCC116D8DAD6696771788D6BC72B312955C5624C5FF874C96DF5C
+[11/17/26 20:53:58] info     Setting key SP/DEVICEID2, value 6614B5F201EE60C3079126FE1943678FCFE13CF02E3FEFAB44729F8C42A00AFE&8C374B8F639516B74187044BBDD1B8E04029E3A7917D3BBA0632FDECB6883B0F&A42AC119913BCC116D8DAD6696771788D6BC72B312955C5624C5FF874C96DF5C (maxCount 1)
+[11/17/26 20:53:58] info     Setting key SP/UUID, value 0d1d4224ed4e1ab193257c25720aa3c4ce14a7ee6614B5F201EE60C3079126FE1943678FCFE13CF02E3FEFAB44729F8C42A00AFE&8C374B8F639516B74187044BBDD1B8E04029E3A7917D3BBA0632FDECB6883B0F&A42AC119913BCC116D8DAD6696771788D6BC72B312955C5624C5FF874C96DF5C (maxCount 1)
+[11/17/26 20:53:58] info     Set senddmp exe path to D:\Autodesk - AutoCAD\AutoCAD 2027\CER\senddmp.exe
+[11/17/26 20:53:58] info     The cer_service exe D:\Autodesk - AutoCAD\AutoCAD 2027\CER\service\cer_service.exe is not in folder D:\Autodesk - AutoCAD\AutoCAD 2027\CER\, it's not a sandbox
+[11/17/26 20:53:58] info     launching D:\Autodesk - AutoCAD\AutoCAD 2027\CER\upi.exe "D:\Autodesk - AutoCAD\AutoCAD 2027\acadm\en-US\UPI\upiconfig.xml" C:\Users\dlt20\AppData\Local\Temp\15FCE767F24F74D1\Temp\upi_info.xml
+[11/17/26 20:53:58] info     Setting key SP/UPI_PRODUCT, value AMECH_PP (maxCount 1)
+[11/17/26 20:53:58] info     Setting key SP/UPI_RELEASE, value 2027 (maxCount 1)
+[11/17/26 20:53:58] info     Setting key SP/UPI_MASTER, value {28B89EEF-A105-0409-2102-CF3F3A09B77D} (maxCount 1)
+[11/17/26 20:53:58] info     Setting key SP/UPI_BUILD, value 31.0.52.0.0 (maxCount 1)
+[11/17/26 20:53:58] info     Setting key SP/UPI_FULL_XML, value <?xml version="1.0"?><upipackage><upivalue version="1.0" type="product" requestingapp="true"><level name="productline" id="AMECH_PP"><level name="release" id="2027"><level name="master" id="{28B89EEF-A105-0409-2102-CF3F3A09B77D}"><level name="build" id="31.0.52.0.0"/></level></level></level></upivalue>
+<upivalue version="1.0" type="product"><level name="productline" id="PLC0000013"><level name="release" id="2023"><level name="master" id="{C560BA65-D50F-40AD-A1FD-79334BB120E6}"><level name="build" id="3.0.1.1.0"/></level></level></level></upivalue>
+<upivalue version="1.0" type="product"><level name="productline" id=""><level name="release" id=""><level name="master" id=""><level name="build" id=""/></level></level></level></upivalue>
+<upivalue version="1.0" type="product"><level name="productline" id=""><level name="release" id=""><level name="master" id=""><level name="build" id=""/></level></level></level></upivalue>
+<upivalue version="1.0" type="product"><level name="productline" id="PLC0000013"><level name="release" id="2022"><level name="master" id="{0197CA72-138B-4A7E-9E95-E0440AFAEE5F}"><level name="build" id="2.3.7.0"/></level></level></level></upivalue>
+<upivalue version="1.0" type="product"><level name="productline" id=""><level name="release" id=""><level name="master" id=""><level name="build" id=""/></level></level></level></upivalue>
+<upivalue version="1.0" type="product"><level name="productline" id=""><level name="release" id=""><level name="master" id=""><level name="build" id=""/></level></level></level></upivalue>
+<upivalue version="1.0" type="product"><level name="productline" id="AMECH_PP"><level name="release" id="2027"><level name="master" id="{28B89EEF-A105-0000-0102-CF3F3A09B77D}"><level name="build" id="31.0.52.0.0"/></level></level></level></upivalue>
+<upivalue version="1.0" type="product"><level name="productline" id="ARCHDESK"><level name="release" id="2027"><level name="master" id="{28B89EEE-A104-0000-5102-CF3F3A09B77D}"><level name="build" id="8.9.46.0"/></level></level></level></upivalue>
+<upivalue version="1.0" type="product"><level name="productline" id="AMECH_PP"><level name="release" id="2027"><level name="master" id="{28B89EEF-A105-0409-1102-CF3F3A09B77D}"><level name="build" id="31.0.52.0.0"/></level></level></level></upivalue>
+<upivalue version="1.0" type="product"><level name="productline" id="ACD"><level name="release" id="2027"><level name="master" id="{28B89EEF-A101-0000-0102-CF3F3A09B77D}"><level name="build" id="26.0.60.0.0"/></level></level></level></upivalue>
+<upivalue version="1.0" type="product"><level name="productline" id="ACD"><level name="release" id="2027"><level name="master" id="{28B89EEF-A101-0409-1102-CF3F3A09B77D}"><level name="build" id="26.0.60.0.0"/></level></level></level></upivalue>
+<upivalue version="1.0" type="product"><level name="productline" id="INVRO"><level name="release" id="2026"><level name="master" id="English_Locked_x64"><level name="build" id="30.40.43500.0000"/></level></level></level></upivalue>
+<upi_error>Error loading C:\Program Files\Autodesk\Inventor 2026\Bin\NastranSolver\UPI\UpiConfig.xml</upi_error><upivalue version="1.0" type="product"><level name="productline" id="INVPROSA"><level name="release" id="2026"><level name="master" id="English_Locked_x64"><level name="build" id="30.40.43500.0000"/></level></level></level></upivalue>
+<upivalue version="1.0" type="product"><level name="productline" id="ACAD_E"><level name="release" id="2026"><level name="master" id="{28B89EEF-9107-0000-7102-CF3F3A09B77D}"><level name="build" id="23.0.96.0.0"/></level></level></level></upivalue>
+<upivalue version="1.0" type="product"><level name="productline" id="ACAD_E"><level name="release" id="2026"><level name="master" id="{28B89EEF-9107-0409-8102-CF3F3A09B77D}"><level name="build" id="23.0.54.0.0"/></level></level></level></upivalue>
+<upivalue version="1.0" type="product"><level name="productline" id="PLC0000037"><level name="release" id="2026"><level name="master" id="{28B89EEF-9128-0409-0100-CF3F3A09B77D}"><level name="build" id="25.1.60.0.0"/></level></level></level></upivalue>
+</upipackage> (maxCount 1)
+[11/17/26 20:53:58] info     set legacy options: /APPXML "<AppInformation name=\"AutoCAD Mechanical\" version=\"31.0.52.0\" />"
+[11/17/26 20:53:58] info     Setting key RP/AppXML, value <AppInformation name="AutoCAD Mechanical" version="31.0.52.0" /> (maxCount 100)
+[11/17/26 20:53:58] info     Setting key RP/CadSettingsRegPath, value Software\Autodesk\AutoCAD\R26.0\ACAD-A105:409\CadManagerControl\CustomerErrorReport (maxCount 1)
+[11/17/26 20:53:58] info     Setting key RP/AppLocaleId, value 1033 (maxCount 1)
+[11/17/26 20:53:58] info     Setting key RP/AppXML, value <ProductInformation name ="AutoCAD" build_version="X.60.0.0(x64)" registry_version="26.0" install_id_string="15FCE767F24F74D1" registry_localeID="1033" git_commit_id="90c984aa66a571142ee0757584bac517eec2175a" /> (maxCount 100)
+[11/17/26 20:53:58] info     Setting key SP/THEME_TYPE, value Blue (maxCount 1)
+[11/17/26 20:53:58] info     Setting key SP/EXCEPTION_INFO_POINTER, value 140703661720856 (maxCount 1)
+[11/17/26 20:53:58] info     Setting key SP/THREAD_ID, value 4294967295 (maxCount 1)
+[11/17/26 20:53:58] info     Get key SP/THREAD_ID, index 0: "4294967295"
+[11/17/26 20:53:58] info     Setting key SP/WER, value 0 (maxCount 1)
+[11/17/26 20:53:58] info     Get key SP/WER, index 0: "0"
+[11/17/26 20:53:58] info     Registered D:\Autodesk - AutoCAD\AutoCAD 2027\cer.dll as WER runtime exception module
+[11/17/26 20:53:58] info     Current ErrorMode is 32769
+[11/17/26 20:53:58] debug    Receiver ping: pong

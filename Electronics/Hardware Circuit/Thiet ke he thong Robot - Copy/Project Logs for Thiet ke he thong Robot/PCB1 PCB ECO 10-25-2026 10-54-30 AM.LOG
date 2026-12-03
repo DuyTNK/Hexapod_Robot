@@ -1,0 +1,22 @@
+Change Component Comment : Designator=6V6 #1 Old Comment=Header 2P 2.54 Duc Cong New Comment=6V6 #1
+Change Component Comment : Designator=6V6 #2 Old Comment=Header 2P 2.54 Duc Cong New Comment=6V6 #2
+Change Component Comment : Designator=7V4 #1 Old Comment=Header 2P 2.54 Duc Cong New Comment=7V4 #1
+Change Component Comment : Designator=7V4 #2 Old Comment=Header 2P 2.54 Duc Cong New Comment=7V4 #2
+Change Component Comment : Designator=7V4 Old Comment=Header 2P 2.54 Duc Cong New Comment=7V4
+Change Component Comment : Designator=5V Old Comment=Header 2P 2.54 Duc Thang New Comment=5V
+Change Component Comment : Designator=7V4 #3 Old Comment=Header 2P 2.54 Duc Thang New Comment=7V4 #3
+Change Component Comment : Designator=HC-SR04 Old Comment=Header 4P 2.54 Duc Thang New Comment=HC-SR04
+Change Component Comment : Designator=Driver #1 Old Comment=Header 6P 2.54 Duc Thang New Comment=Driver #1
+Change Component Comment : Designator=Driver #2 Old Comment=Header 6P 2.54 Duc Thang New Comment=Driver #2
+Change Component Comment : Designator=STM32 Col 1 Old Comment=JP 1x20 2.54 New Comment=STM32 Col 1
+Change Component Comment : Designator=STM32 Col 2 Old Comment=JP 1x20 2.54 New Comment=STM32 Col 2
+Added Component: Designator=?(XH2.54M-2)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH001283"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "Header 2P XH2.54-2P Ð?c Th?ng"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=5V Pin=?-1
+Added Pin To Net: NetName=GND Pin=?-2
+Added Member To Class: ClassName=Mach_phan_phoi Member=Component ? 5V

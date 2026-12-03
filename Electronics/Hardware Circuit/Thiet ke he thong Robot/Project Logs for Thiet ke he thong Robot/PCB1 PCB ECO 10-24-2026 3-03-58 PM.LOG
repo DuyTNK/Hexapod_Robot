@@ -1,0 +1,4 @@
+Added Component: Designator=JP?(CON10)
+Add component (AddParameter): Name = "Value"; Value = "Connector 10"; VariantName = "[No Variations]"
+Added Member To Class: ClassName=Mach_phan_phoi Member=Component JP? JP10
+Added Member To Class: ClassName=Mach_phan_phoi Member=Component JP? JP6

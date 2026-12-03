@@ -1,0 +1,17 @@
+Removed Member From Class: ClassName=ESP-CAM Member=ESP32-CAM
+Added Component: Designator=J?(ESP32-CAM)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/ESP32-CAM/AI-Thinker/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "AI-Thinker"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "ESP32-CAM"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/ESP32-CAM/AI-Thinker/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=J?-P$1
+Added Pin To Net: NetName=ESP-TX Pin=J?-P$2
+Added Pin To Net: NetName=ESP-RX Pin=J?-P$3
+Added Pin To Net: NetName=5V Pin=J?-P$4
+Added Pin To Net: NetName=GND Pin=J?-P$5
+Added Pin To Net: NetName=5V Pin=J?-P$9
+Added Pin To Net: NetName=GND Pin=J?-P$10
+Added Member To Class: ClassName=ESP-CAM Member=Component C? 10uF
+Added Member To Class: ClassName=ESP-CAM Member=Component J? ESP32-CAM

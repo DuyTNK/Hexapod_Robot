@@ -1,0 +1,7 @@
+Added Pin To Net: NetName=GND Pin=HC-SR04-1
+Added Pin To Net: NetName=ECHO Pin=HC-SR04-2
+Added Net: Name=ECHO
+Added Pin To Net: NetName=TRIG Pin=HC-SR04-3
+Added Net: Name=TRIG
+Added Pin To Net: NetName=VCC Pin=HC-SR04-4
+Added Net: Name=VCC

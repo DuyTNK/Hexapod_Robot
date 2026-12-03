@@ -1,0 +1,4 @@
+Change Component Designator: OldDesignator=J1 NewDesignator=ESP32-CAM
+Added Member To Class: ClassName=Mach_phan_phoi Member=Component ESP-CAM
+Added Member To Class: ClassName=WiringSchDoc Member=Component ESP-CAM
+Add Class Member: Failed to add class member : Component H? ESP32-CAM Header

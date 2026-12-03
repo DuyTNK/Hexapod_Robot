@@ -1,0 +1,454 @@
+<html>
+<head>
+<META http-equiv="Content-Type" content="text/html">
+<style type="text/css">
+		h1, h2, h3, h4, h5, h6 {
+			font-family : segoe ui;
+			color : black;
+			background-color : #EDE7D9;
+			padding: 0.3em;
+		}
+
+		h1 {
+			font-size: 1.2em;
+		}		
+
+		h2 {
+			font-size: 1.2em;
+		}
+
+		body {
+			font-family : segoe ui;
+		}
+
+		td, th {
+			padding: 0.5em;
+			text-align : left;
+			width: 10em;
+		}
+		th {
+			background-color : #EEEEEE;
+
+		}
+		th.column1, td.column1 {
+			text-align: left;
+			width : auto;
+		}
+		table {
+			width : 100%;
+			font-size: 0.9em;
+		}
+
+		.DRC_summary_header {
+			padding-bottom : 0.1em;
+			border : 0px solid black;
+			width: 100%;
+			align: left;
+		}
+
+		.DRC_summary_header_col1,
+		.DRC_summary_header_col2, 
+		.DRC_summary_header_col3 {
+			color : black;
+			font-size:100%;
+			padding : 0em;
+			padding-top : 0.2em;
+			padding-bottom 0.2em;
+			border : 0px solid black;
+			vertical-align: top;
+			text-align: left;
+		}
+
+		.DRC_summary_header_col1 {
+			font-weight: bold;
+			width: 9em;
+		}
+
+		.DRC_summary_header_col2 {
+			width: 0.1em;
+		
+		}
+
+		.DRC_summary_header_col3 {
+			width : auto;
+		}
+
+		.header_holder {
+		    Width = 100%;
+		    border = 0px solid green;
+		    padding = 0;
+		}
+
+
+		.front_matter, .front_matter_column1, .front_matter_column2, .front_matter_column3
+		{
+			left : 0;
+			top : 0;
+			padding: 0em;
+			padding-top : 0.1em;
+			border : 0px solid black;
+			width : 100%;
+			vertical-align: top;
+			text-align: left;
+		}
+
+		.front_matter_column1 {
+			width : 8em;
+			font-weight: bold;
+		}
+
+		.front_matter_column2 {
+			width: 0.1em;
+		}
+
+		.front_matter_column3 {
+			width : auto;
+		}
+
+		.total_column1, .total_column {
+			font-weight : bold;
+		}
+		.total_column1 {
+			text-align : left;
+		}
+		.warning, .error {
+			color : red;
+			font-weight : bold;
+		}
+		tr.onmouseout_odd {
+			background-color : #white;
+		}
+		tr.onmouseout_even { 
+			background-color : #FAFAFA;
+		}
+		tr.onmouseover_odd, tr.onmouseover_even { 
+			background-color : #EEEEEE;
+		} 
+		a:link, a:visited, .q a:link,.q a:active,.q {
+			color: #21489e; 
+		}
+		a:link.callback, a:visited.callback { 
+			color: #21489e;
+		}
+		a:link.customize, a:visited.customize {
+			color: #C0C0C0;
+			position: absolute; 
+			right: 10px;
+		}	
+		p.contents_level1 {
+			font-weight : bold;
+			font-size : 110%;
+			margin : 0.5em;
+		}
+		p.contents_level2 {
+			position : relative;
+			left : 20px;
+			margin : 0.5em;
+		}
+	</style><script type="text/javascript">
+		function coordToMils(coord) {
+			var number = coord / 10000;
+			
+			if (number != number.toFixed(3))
+				number = number.toFixed(3);
+
+			return number + 'mil'
+		}
+
+		function coordToMM(coord) {
+			var number = 0.0254 * coord / 10000;
+			
+			if (number != number.toFixed(4))
+				number = number.toFixed(4);
+			
+			return number + 'mm'
+		}
+	
+		function convertCoord(coordNode, units) {
+			for (var i = 0; i < coordNode.childNodes.length; i++) {
+				coordNode.removeChild(coordNode.childNodes[i]);
+			}
+
+			var coord = coordNode.getAttribute('value');
+			if (coord != null) {
+				if (units == 'mm') {
+					textNode = document.createTextNode(coordToMM(coord));
+					coordNode.appendChild(textNode);
+				} else if (units == 'mil') {
+					textNode = document.createTextNode(coordToMils(coord));		
+					coordNode.appendChild(textNode);	
+				}
+			}
+		}
+	
+		function convertUnits(unitNode, units) {
+			for (var i = 0; i < unitNode.childNodes.length; i++) {
+				unitNode.removeChild(unitNode.childNodes[i]);		
+			}
+		
+			textNode = document.createTextNode(units); 
+			unitNode.appendChild(textNode);
+		}
+	
+		function changeUnits(radio_input, units) {
+			if (radio_input.checked) {
+			
+				var elements = document.getElementsByName('coordinate');
+				if (elements) {
+					for (var i = 0; i < elements.length; i++) {
+						convertCoord(elements[i], units);
+					}
+				}
+	
+				var elements = document.getElementsByName('units');
+				if (elements) {
+					for (var i = 0; i < elements.length; i++) {
+						convertUnits(elements[i], units);
+					}
+				}
+			}
+		}
+	</script><title>Design Rule Verification Report</title>
+</head>
+<body onload=""><img ALT="Altium" src="
+			file://D:\Altium Designer 24\Share Documents\Templates\AD_logo.png
+		"><h1>Design Rule Verification Report</h1>
+<table class="header_holder">
+<td class="column1">
+<table class="front_matter">
+<tr class="front_matter">
+<td class="front_matter_column1">Date:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3">10/31/2026</td>
+</tr>
+<tr class="front_matter">
+<td class="front_matter_column1">Time:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3">3:29:01 PM</td>
+</tr>
+<tr class="front_matter">
+<td class="front_matter_column1">Elapsed Time:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3">00:00:02</td>
+</tr>
+<tr class="front_matter">
+<td class="front_matter_column1">Filename:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3"><a href="file:///C:\Users\dlt20\Desktop\HK261\ME4135 - Thiet ke he thong Robot\Electronics\Hardware Circuit\Thiet ke he thong Robot\PCB1.PcbDoc" class="file"><acronym title="C:\Users\dlt20\Desktop\HK261\ME4135 - Thiet ke he thong Robot\Electronics\Hardware Circuit\Thiet ke he thong Robot\PCB1.PcbDoc">C:\Users\dlt20\Desktop\HK261\ME4135 - Thiet ke he thong Robot\Electronics\Hardware Circuit\Thiet ke he thong Robot\PCB1.PcbDoc</acronym></a></td>
+</tr>
+</table>
+</td>
+<td class="column2">
+<table class="DRC_summary_header">
+<tr>
+<td class="DRC_summary_header_col1">Warnings:</td>
+<td class="DRC_summary_header_col2"></td>
+<td class="DRC_summary_header_col3">0</td></tr>
+<tr>
+<td class="DRC_summary_header_col1">Rule Violations:</td>
+<td class="DRC_summary_header_col2"></td>
+<td class="DRC_summary_header_col3" style="color : red">22</td></tr>
+</table>
+</td>
+</table><a name="ID3E1KTDFZJUM3XJ3O1XMQ5S0KKDRWXOKK0TFYSH0QMC2G0AINGUL"><h2>Summary</h2></a><table>
+<tr>
+<th class="column1">Warnings</th>
+<th class="column2">Count</th>
+</tr>
+<tr>
+<td style="font-weight : bold; text-align : right" class="column1">Total</td>
+<td style="font-weight : bold" class="column2">0</td>
+</tr>
+</table><br><table>
+<tr>
+<th class="column1">Rule Violations</th>
+<th class="column2">Count</th>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDTSHYW0SSQLVOWROCQT0HYI5ACNYTN0BNHBEKYH3QF5WNP5OCMSF">Clearance Constraint (Gap=0.2mm) (All),(All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDHUR0PGKP02OLCYFQ2XSU5ESVIEIAOIZN551Q4IN5F0MIGAEYRDEP">Short-Circuit Constraint (Allowed=No) (All),(All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDVI2GNA0HFEONECLYECQRYKQ3JFH0OFWRRI51SPC5VSI5QMDSF0CK">Un-Routed Net Constraint ( (All) )</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDCVBGD3CGFBPBC5OPNNSA5PEIFGWYTXDLK3202SLDORT5PJTBAMRE">Modified Polygon (Allow modified: No), (Allow shelved: No)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#ID3SOE1WLDTA4GHNJR4KFZLALF4LKQEZLAPIHIMRP1MPOFYMWJC0VM">Width Constraint (Min=0.5mm) (Max=1mm) (Preferred=1mm) (InNet('5V'))</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDH0NTIN2MKFGHPU1ZEJNUT1DSQJZSR4XWYUCZ0KMETTMKJVRVQX2G">Width Constraint (Min=0.5mm) (Max=1mm) (Preferred=1mm) (InNet('6V6 #1'))</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#ID335OTYTH50W5KWFJY0GEA1JCTHXKUBJL1WKAJ1OZIBWQIWPWCZEL">Width Constraint (Min=0.5mm) (Max=1mm) (Preferred=1mm) (InNet('6V6 #2'))</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDBCUNWPNGTROMBCEJ5AUWXF0YVFBYQ2WLNWRH5XOMM31WQ55R3YPP">Width Constraint (Min=0.5mm) (Max=1mm) (Preferred=1mm) (InNet('7V4'))</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDKLSWRWPD3FW0PHGE15NFDPQLSN0KXUIXNVX1PIFTR4ONET5EH1UF">Width Constraint (Min=0.3mm) (Max=1mm) (Preferred=0.8mm) (InNet('No Net'))</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#ID1YNXGM0KXLGWHXYJXVJ0ZVWSNLBDRSB2NXVT2JOBCPYUSPO1XG0J">Width Constraint (Min=0.5mm) (Max=1mm) (Preferred=1mm) (InNet('GND'))</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDU5WTCMRC4ESGOIZR5AY4LU3HHJUG0V3QOCBKFTK502U13AYURZHE">Width Constraint (Min=0.3mm) (Max=0.8mm) (Preferred=0.8mm) (InNet('B1'))</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDGMRCYPOHVIPUNSZS42AVWVU3WJPGA3P5UXPAXBCTHLZREARN0UDK">Width Constraint (Min=0.3mm) (Max=0.8mm) (Preferred=0.8mm) (InNet('B0'))</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDAVJECPRECVPICFKOVZI23J0YBLGMK0SFK1XZGHGFBCN45SGEGZMG">Width Constraint (Min=0.5mm) (Max=1mm) (Preferred=1mm) (InNet('Net6V6 #1_1'))</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#ID2LTZE15KW2OTGVGZXVKQPU0Q1GAMA4F405Y3VINS3ZXERLDO2LMH">Width Constraint (Min=0.3mm) (Max=1mm) (Preferred=1mm) (InNet('Net5V_1'))</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDCCAOQJIECG1UOKQVZN0GHKWQLNO4VKNERPJ3ZAIGHYBNOZXKA24J">Width Constraint (Min=0.5mm) (Max=1mm) (Preferred=1mm) (InNet('Net6V6 #2_1'))</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDYWOY1L0DMJKUKRFYY1VUG5JNBC1MK0HGCPQWTTOE1E3VEZQGZUZE">Width Constraint (Min=0.5mm) (Max=0.8mm) (Preferred=0.8mm) (InNet('B6'))</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDUHW2FYDHY13XLWB5HGSCO3LVWGWGVQTTTEZ0JFN1XNAOUMC5IFEJ">Width Constraint (Min=0.5mm) (Max=1mm) (Preferred=1mm) (InNet('3V3'))</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDE105V0G3LCF1HIDYI4SMDO0YNJERJRSIYB0ZW2NRBQKHYS1DN3E">Width Constraint (Min=0.5mm) (Max=0.8mm) (Preferred=0.8mm) (InNet('B10'))</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDIOPJOFPPNJSSE213RVAUGMNCDDDRIAEYVLFEYJKPI3OMLU5SWL">Width Constraint (Min=0.5mm) (Max=0.8mm) (Preferred=0.8mm) (InNet('B11'))</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDHBMNOLH4FFFTF1RP2FCEY0GBYHYYTMLSXOXBLHBNTW1DL2YGMLZ">Width Constraint (Min=0.5mm) (Max=0.8mm) (Preferred=0.8mm) (InNet('B7'))</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#ID3054LTEXPJFOKO31W4JA2RYMSHGDYC44EEFDUWIER5YEAB0JWFME">Power Plane Connect Rule(Relief Connect )(Expansion=0.508mm) (Conductor Width=0.254mm) (Air Gap=0.254mm) (Entries=4) (All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#ID2HDIE13E5KHPEQJXAR45IS4ZEJG2OLRYHHMSETOLDJGEQAGAYGFN">Hole Size Constraint (Min=0.025mm) (Max=3.5mm) (All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#ID2BIJYQHNOWE2BF0G3DKC2RPHOGSNGAFTI3KKX4E44MLDRJ0FR5OK">Hole To Hole Clearance (Gap=0.254mm) (All),(All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDVN5ZQQB4HKULF1XHE2SKHOIWCGL3DJVMZD053TMVJZSWMHCH2CKJ">Minimum Solder Mask Sliver (Gap=0.254mm) (All),(All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDVABHPRWVO0YKLG3YECTPYEDWCWNQQPCDGAHFTO151H4AIDB2SXM">Silk To Solder Mask (Clearance=0.254mm) (IsPad),(All)</a></td>
+<td class="column2">22</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDBTTBN3QEWNFSPOMNBJJYIWQBUEE5CDQVJYVAUFJ0VKO12UDYKBJN">Silk to Silk (Clearance=0.254mm) (All),(All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#ID5JOO2II5WK4BGW1J4ZXMHTV4DJKTSHU3ZXJ3LXEJ3KZWGDLZUMVP">Net Antennae (Tolerance=0mm) (All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#ID0CPW51DMN2RUJWXLNKUZ2PUJAOKYXXXKEX4ARCM2SP4KVQSKYJSP">Height Constraint (Min=0mm) (Max=25.4mm) (Prefered=12.7mm) (All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr>
+<td style="font-weight : bold; text-align : right" class="column1">Total</td>
+<td style="font-weight : bold" class="column2">22</td>
+</tr>
+</table><br><a name="IDVABHPRWVO0YKLG3YECTPYEDWCWNQQPCDGAHFTO151H4AIDB2SXM"><table>
+<tr>
+<th style="text-align : left" colspan="1" class="rule">Silk To Solder Mask (Clearance=0.254mm) (IsPad),(All)</th>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\dlt20\Desktop\HK261\ME4135 - Thiet ke he thong Robot\Electronics\Hardware Circuit\Thiet ke he thong Robot\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=777.048mil|Location2.X=788.298mil|Location1.Y=947.462mil|Location2.Y=958.712mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\dlt20\Desktop\HK261\ME4135 - Thiet ke he thong Robot\Electronics\Hardware Circuit\Thiet ke he thong Robot\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=777.048mil|Location2.X=788.298mil|Location1.Y=947.462mil|Location2.Y=958.712mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.205mm &lt; 0.254mm) Between Pad 6V6 #1-1(20.769mm,23.217mm) on Multi-Layer And Track (15.943mm,24.411mm)(23.131mm,24.411mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.205mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\dlt20\Desktop\HK261\ME4135 - Thiet ke he thong Robot\Electronics\Hardware Circuit\Thiet ke he thong Robot\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=712.048mil|Location2.X=723.298mil|Location1.Y=948.72mil|Location2.Y=959.97mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\dlt20\Desktop\HK261\ME4135 - Thiet ke he thong Robot\Electronics\Hardware Circuit\Thiet ke he thong Robot\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=712.048mil|Location2.X=723.298mil|Location1.Y=948.72mil|Location2.Y=959.97mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.141mm &lt; 0.254mm) Between Pad 6V6 #1-2(18.229mm,23.217mm) on Multi-Layer And Track (15.943mm,24.411mm)(23.131mm,24.411mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.141mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\dlt20\Desktop\HK261\ME4135 - Thiet ke he thong Robot\Electronics\Hardware Circuit\Thiet ke he thong Robot\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2567.048mil|Location2.X=2578.298mil|Location1.Y=947.462mil|Location2.Y=958.712mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\dlt20\Desktop\HK261\ME4135 - Thiet ke he thong Robot\Electronics\Hardware Circuit\Thiet ke he thong Robot\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2567.048mil|Location2.X=2578.298mil|Location1.Y=947.462mil|Location2.Y=958.712mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.205mm &lt; 0.254mm) Between Pad 6V6 #2-1(66.235mm,23.217mm) on Multi-Layer And Track (61.409mm,24.411mm)(68.597mm,24.411mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.205mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\dlt20\Desktop\HK261\ME4135 - Thiet ke he thong Robot\Electronics\Hardware Circuit\Thiet ke he thong Robot\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2502.048mil|Location2.X=2513.298mil|Location1.Y=948.72mil|Location2.Y=959.97mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\dlt20\Desktop\HK261\ME4135 - Thiet ke he thong Robot\Electronics\Hardware Circuit\Thiet ke he thong Robot\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2502.048mil|Location2.X=2513.298mil|Location1.Y=948.72mil|Location2.Y=959.97mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.141mm &lt; 0.254mm) Between Pad 6V6 #2-2(63.695mm,23.217mm) on Multi-Layer And Track (61.409mm,24.411mm)(68.597mm,24.411mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.141mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\dlt20\Desktop\HK261\ME4135 - Thiet ke he thong Robot\Electronics\Hardware Circuit\Thiet ke he thong Robot\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1224.548mil|Location2.X=1235.798mil|Location1.Y=947.462mil|Location2.Y=958.712mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\dlt20\Desktop\HK261\ME4135 - Thiet ke he thong Robot\Electronics\Hardware Circuit\Thiet ke he thong Robot\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1224.548mil|Location2.X=1235.798mil|Location1.Y=947.462mil|Location2.Y=958.712mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.205mm &lt; 0.254mm) Between Pad 7V4 #1-1(32.135mm,23.217mm) on Multi-Layer And Track (27.309mm,24.411mm)(34.498mm,24.411mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.205mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\dlt20\Desktop\HK261\ME4135 - Thiet ke he thong Robot\Electronics\Hardware Circuit\Thiet ke he thong Robot\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1159.548mil|Location2.X=1170.798mil|Location1.Y=948.72mil|Location2.Y=959.97mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\dlt20\Desktop\HK261\ME4135 - Thiet ke he thong Robot\Electronics\Hardware Circuit\Thiet ke he thong Robot\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1159.548mil|Location2.X=1170.798mil|Location1.Y=948.72mil|Location2.Y=959.97mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.141mm &lt; 0.254mm) Between Pad 7V4 #1-2(29.595mm,23.217mm) on Multi-Layer And Track (27.309mm,24.411mm)(34.498mm,24.411mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.141mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\dlt20\Desktop\HK261\ME4135 - Thiet ke he thong Robot\Electronics\Hardware Circuit\Thiet ke he thong Robot\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2119.548mil|Location2.X=2130.798mil|Location1.Y=947.462mil|Location2.Y=958.712mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\dlt20\Desktop\HK261\ME4135 - Thiet ke he thong Robot\Electronics\Hardware Circuit\Thiet ke he thong Robot\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2119.548mil|Location2.X=2130.798mil|Location1.Y=947.462mil|Location2.Y=958.712mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.205mm &lt; 0.254mm) Between Pad 7V4 #2-1(54.868mm,23.217mm) on Multi-Layer And Track (50.042mm,24.411mm)(57.231mm,24.411mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.205mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\dlt20\Desktop\HK261\ME4135 - Thiet ke he thong Robot\Electronics\Hardware Circuit\Thiet ke he thong Robot\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2054.548mil|Location2.X=2065.798mil|Location1.Y=948.72mil|Location2.Y=959.97mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\dlt20\Desktop\HK261\ME4135 - Thiet ke he thong Robot\Electronics\Hardware Circuit\Thiet ke he thong Robot\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2054.548mil|Location2.X=2065.798mil|Location1.Y=948.72mil|Location2.Y=959.97mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.141mm &lt; 0.254mm) Between Pad 7V4 #2-2(52.328mm,23.217mm) on Multi-Layer And Track (50.042mm,24.411mm)(57.231mm,24.411mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.141mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\dlt20\Desktop\HK261\ME4135 - Thiet ke he thong Robot\Electronics\Hardware Circuit\Thiet ke he thong Robot\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1673.115mil|Location2.X=1684.365mil|Location1.Y=949.55mil|Location2.Y=960.8mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\dlt20\Desktop\HK261\ME4135 - Thiet ke he thong Robot\Electronics\Hardware Circuit\Thiet ke he thong Robot\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1673.115mil|Location2.X=1684.365mil|Location1.Y=949.55mil|Location2.Y=960.8mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.217mm &lt; 0.254mm) Between Pad 7V4-2(42.64mm,23.2mm) on Multi-Layer And Track (37.814mm,24.47mm)(47.542mm,24.47mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.217mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\dlt20\Desktop\HK261\ME4135 - Thiet ke he thong Robot\Electronics\Hardware Circuit\Thiet ke he thong Robot\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1573.115mil|Location2.X=1584.365mil|Location1.Y=949.55mil|Location2.Y=960.8mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\dlt20\Desktop\HK261\ME4135 - Thiet ke he thong Robot\Electronics\Hardware Circuit\Thiet ke he thong Robot\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1573.115mil|Location2.X=1584.365mil|Location1.Y=949.55mil|Location2.Y=960.8mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.217mm &lt; 0.254mm) Between Pad 7V4-3(40.1mm,23.2mm) on Multi-Layer And Track (37.814mm,24.47mm)(47.542mm,24.47mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.217mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\dlt20\Desktop\HK261\ME4135 - Thiet ke he thong Robot\Electronics\Hardware Circuit\Thiet ke he thong Robot\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1824.71mil|Location2.X=1832.377mil|Location1.Y=3057.033mil|Location2.Y=3064.699mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\dlt20\Desktop\HK261\ME4135 - Thiet ke he thong Robot\Electronics\Hardware Circuit\Thiet ke he thong Robot\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1824.71mil|Location2.X=1832.377mil|Location1.Y=3057.033mil|Location2.Y=3064.699mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.254mm) Between Pad Cau chi 5V-1(47.715mm,78mm) on Multi-Layer And Track (46.445mm,74.825mm)(46.445mm,81.175mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\dlt20\Desktop\HK261\ME4135 - Thiet ke he thong Robot\Electronics\Hardware Circuit\Thiet ke he thong Robot\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2124.71mil|Location2.X=2132.377mil|Location1.Y=3039.294mil|Location2.Y=3046.961mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\dlt20\Desktop\HK261\ME4135 - Thiet ke he thong Robot\Electronics\Hardware Circuit\Thiet ke he thong Robot\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2124.71mil|Location2.X=2132.377mil|Location1.Y=3039.294mil|Location2.Y=3046.961mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.254mm) Between Pad Cau chi 5V-1(52.795mm,78mm) on Multi-Layer And Track (54.065mm,74.825mm)(54.065mm,81.175mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\dlt20\Desktop\HK261\ME4135 - Thiet ke he thong Robot\Electronics\Hardware Circuit\Thiet ke he thong Robot\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1174.71mil|Location2.X=1182.377mil|Location1.Y=3057.033mil|Location2.Y=3064.699mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\dlt20\Desktop\HK261\ME4135 - Thiet ke he thong Robot\Electronics\Hardware Circuit\Thiet ke he thong Robot\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1174.71mil|Location2.X=1182.377mil|Location1.Y=3057.033mil|Location2.Y=3064.699mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.254mm) Between Pad Cau chi 5V-2(31.205mm,78mm) on Multi-Layer And Track (29.935mm,74.825mm)(29.935mm,81.175mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\dlt20\Desktop\HK261\ME4135 - Thiet ke he thong Robot\Electronics\Hardware Circuit\Thiet ke he thong Robot\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1474.71mil|Location2.X=1482.377mil|Location1.Y=3039.294mil|Location2.Y=3046.961mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\dlt20\Desktop\HK261\ME4135 - Thiet ke he thong Robot\Electronics\Hardware Circuit\Thiet ke he thong Robot\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1474.71mil|Location2.X=1482.377mil|Location1.Y=3039.294mil|Location2.Y=3046.961mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.254mm) Between Pad Cau chi 5V-2(36.285mm,78mm) on Multi-Layer And Track (37.555mm,74.825mm)(37.555mm,81.175mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\dlt20\Desktop\HK261\ME4135 - Thiet ke he thong Robot\Electronics\Hardware Circuit\Thiet ke he thong Robot\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=281.757mil|Location2.X=289.424mil|Location1.Y=1489.671mil|Location2.Y=1497.337mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\dlt20\Desktop\HK261\ME4135 - Thiet ke he thong Robot\Electronics\Hardware Circuit\Thiet ke he thong Robot\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=281.757mil|Location2.X=289.424mil|Location1.Y=1489.671mil|Location2.Y=1497.337mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.254mm) Between Pad Cau chi 6V6 #1-1(7mm,39.205mm) on Multi-Layer And Track (3.825mm,37.935mm)(10.175mm,37.935mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\dlt20\Desktop\HK261\ME4135 - Thiet ke he thong Robot\Electronics\Hardware Circuit\Thiet ke he thong Robot\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=244.019mil|Location2.X=251.686mil|Location1.Y=1789.671mil|Location2.Y=1797.337mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\dlt20\Desktop\HK261\ME4135 - Thiet ke he thong Robot\Electronics\Hardware Circuit\Thiet ke he thong Robot\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=244.019mil|Location2.X=251.686mil|Location1.Y=1789.671mil|Location2.Y=1797.337mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.254mm) Between Pad Cau chi 6V6 #1-1(7mm,44.285mm) on Multi-Layer And Track (3.825mm,45.555mm)(10.175mm,45.555mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\dlt20\Desktop\HK261\ME4135 - Thiet ke he thong Robot\Electronics\Hardware Circuit\Thiet ke he thong Robot\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=281.757mil|Location2.X=289.424mil|Location1.Y=2139.671mil|Location2.Y=2147.337mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\dlt20\Desktop\HK261\ME4135 - Thiet ke he thong Robot\Electronics\Hardware Circuit\Thiet ke he thong Robot\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=281.757mil|Location2.X=289.424mil|Location1.Y=2139.671mil|Location2.Y=2147.337mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.254mm) Between Pad Cau chi 6V6 #1-2(7mm,55.715mm) on Multi-Layer And Track (3.825mm,54.445mm)(10.175mm,54.445mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\dlt20\Desktop\HK261\ME4135 - Thiet ke he thong Robot\Electronics\Hardware Circuit\Thiet ke he thong Robot\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=244.019mil|Location2.X=251.686mil|Location1.Y=2439.671mil|Location2.Y=2447.337mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\dlt20\Desktop\HK261\ME4135 - Thiet ke he thong Robot\Electronics\Hardware Circuit\Thiet ke he thong Robot\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=244.019mil|Location2.X=251.686mil|Location1.Y=2439.671mil|Location2.Y=2447.337mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.254mm) Between Pad Cau chi 6V6 #1-2(7mm,60.795mm) on Multi-Layer And Track (3.825mm,62.065mm)(10.175mm,62.065mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\dlt20\Desktop\HK261\ME4135 - Thiet ke he thong Robot\Electronics\Hardware Circuit\Thiet ke he thong Robot\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3116.403mil|Location2.X=3124.07mil|Location1.Y=1489.671mil|Location2.Y=1497.337mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\dlt20\Desktop\HK261\ME4135 - Thiet ke he thong Robot\Electronics\Hardware Circuit\Thiet ke he thong Robot\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3116.403mil|Location2.X=3124.07mil|Location1.Y=1489.671mil|Location2.Y=1497.337mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.254mm) Between Pad Cau chi 6V6 #2-1(79mm,39.205mm) on Multi-Layer And Track (75.825mm,37.935mm)(82.175mm,37.935mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\dlt20\Desktop\HK261\ME4135 - Thiet ke he thong Robot\Electronics\Hardware Circuit\Thiet ke he thong Robot\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3078.665mil|Location2.X=3086.331mil|Location1.Y=1789.671mil|Location2.Y=1797.337mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\dlt20\Desktop\HK261\ME4135 - Thiet ke he thong Robot\Electronics\Hardware Circuit\Thiet ke he thong Robot\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3078.665mil|Location2.X=3086.331mil|Location1.Y=1789.671mil|Location2.Y=1797.337mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.254mm) Between Pad Cau chi 6V6 #2-1(79mm,44.285mm) on Multi-Layer And Track (75.825mm,45.555mm)(82.175mm,45.555mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\dlt20\Desktop\HK261\ME4135 - Thiet ke he thong Robot\Electronics\Hardware Circuit\Thiet ke he thong Robot\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3116.403mil|Location2.X=3124.07mil|Location1.Y=2139.671mil|Location2.Y=2147.337mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\dlt20\Desktop\HK261\ME4135 - Thiet ke he thong Robot\Electronics\Hardware Circuit\Thiet ke he thong Robot\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3116.403mil|Location2.X=3124.07mil|Location1.Y=2139.671mil|Location2.Y=2147.337mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.254mm) Between Pad Cau chi 6V6 #2-2(79mm,55.715mm) on Multi-Layer And Track (75.825mm,54.445mm)(82.175mm,54.445mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Users\dlt20\Desktop\HK261\ME4135 - Thiet ke he thong Robot\Electronics\Hardware Circuit\Thiet ke he thong Robot\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3078.665mil|Location2.X=3086.331mil|Location1.Y=2439.671mil|Location2.Y=2447.337mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Users\dlt20\Desktop\HK261\ME4135 - Thiet ke he thong Robot\Electronics\Hardware Circuit\Thiet ke he thong Robot\PCB1.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3078.665mil|Location2.X=3086.331mil|Location1.Y=2439.671mil|Location2.Y=2447.337mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.254mm) Between Pad Cau chi 6V6 #2-2(79mm,60.795mm) on Multi-Layer And Track (75.825mm,62.065mm)(82.175mm,62.065mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+</table></a><hr color="#EEEEEE"><a href="#top" style="font-size: 0.9em">Back to top</a><br><br></body>
+</html>

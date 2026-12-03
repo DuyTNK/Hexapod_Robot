@@ -1,0 +1,75 @@
+Removed Pin From Net: NetName=5V Pin=C?-1
+Removed Pin From Net: NetName=5V Pin=C?-1
+Removed Pin From Net: NetName=GND Pin=C?-2
+Removed Pin From Net: NetName=GND Pin=C?-2
+Removed Pin From Net: NetName=GND Pin=J?-P$1
+Removed Pin From Net: NetName=ESP-TX Pin=J?-P$2
+Removed Pin From Net: NetName=ESP-RX Pin=J?-P$3
+Removed Pin From Net: NetName=5V Pin=J?-P$4
+Removed Pin From Net: NetName=GND Pin=J?-P$5
+Removed Pin From Net: NetName=5V Pin=J?-P$9
+Removed Pin From Net: NetName=GND Pin=J?-P$10
+Removed Member From Class: ClassName=ESP-CAM Member=J?
+Added Component: Designator=H?(XH2.54M-6)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH001972"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "Header 6P XH2.54-6P Ð?c Th?ng"; VariantName = "[No Variations]"
+Added Component: Designator=JP?(JP 1x8 CT)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH004006"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "Jump Ðon Cái 2.54MM 1x20P Th?ng"; VariantName = "[No Variations]"
+Added Component: Designator=JP?(JP 1x8 CT)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH004006"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "Jump Ðon Cái 2.54MM 1x20P Th?ng"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=C?-1
+Added Pin To Net: NetName=GND Pin=C?-1
+Added Pin To Net: NetName=5V Pin=C?-2
+Added Pin To Net: NetName=5V Pin=C?-2
+Added Pin To Net: NetName=5V Pin=H?-1
+Added Pin To Net: NetName=GND Pin=H?-2
+Added Pin To Net: NetName=5V Pin=JP?-1
+Added Pin To Net: NetName=GND Pin=JP?-2
+Added Pin To Net: NetName=GND Pin=JP?-4
+Added Pin To Net: NetName=ESP-RX Pin=JP?-6
+Added Pin To Net: NetName=ESP-TX Pin=JP?-7
+Added Pin To Net: NetName=GND Pin=JP?-8
+Added Pin To Net: NetName=3V3/5V Pin=JP?-5
+Added Net: Name=3V3/5V
+Added Pin To Net: NetName=3V3 Pin=JP?-1
+Added Net: Name=3V3
+Added Pin To Net: NetName=GPIO0 Pin=JP?-3
+Added Net: Name=GPIO0
+Added Pin To Net: NetName=GPIO2 Pin=JP?-7
+Added Net: Name=GPIO2
+Added Pin To Net: NetName=GPIO4 Pin=JP?-8
+Added Net: Name=GPIO4
+Added Pin To Net: NetName=GPIO12 Pin=JP?-3
+Added Net: Name=GPIO12
+Added Pin To Net: NetName=GPIO13 Pin=H?-3
+Added Pin To Net: NetName=GPIO13 Pin=JP?-4
+Added Net: Name=GPIO13
+Added Pin To Net: NetName=GPIO14 Pin=H?-4
+Added Pin To Net: NetName=GPIO14 Pin=JP?-6
+Added Net: Name=GPIO14
+Added Pin To Net: NetName=GPIO15 Pin=JP?-5
+Added Net: Name=GPIO15
+Added Pin To Net: NetName=GPIO16 Pin=JP?-2
+Added Net: Name=GPIO16
+Added Pin To Net: NetName=NT Pin=H?-5
+Added Net: Name=NT
+Added Pin To Net: NetName=SHUT Pin=H?-6
+Added Net: Name=SHUT
+Added Member To Class: ClassName=ESP-CAM Member=Component C? 10uF
+Added Member To Class: ClassName=ESP-CAM Member=Component H? ESP32-CAM Header
+Added Member To Class: ClassName=ESP-CAM Member=Component JP? ESP Col 2
+Added Member To Class: ClassName=ESP-CAM Member=Component JP? ESP Col 1
